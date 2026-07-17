@@ -6,7 +6,7 @@ jobs:
     name: Build and run unit tests Docker image
     steps:
       - name: check out repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       
       - name: Build docker image
         run: docker build -t unit-tests-image -f Dockerfile .
